@@ -6,6 +6,8 @@ tags: [reinforcement-learning, games, generalization, stable-retro, super-mario,
 description: "Part 10 of the AI Plays Super Mario series. What each part found, what a reader should expect from the finished pipeline, which parts of it carry over to other games and software and which have to be rebuilt, and what the series did not test."
 ---
 
+*Part 10 of [AI Plays Super Mario: series overview](/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/#what-the-series-builds).*
+
 This post closes the series. It does three things: it lists what each part found, with the numbers from the parts themselves; it sets out what a reader who follows the series should expect; and it separates what carries over to another game or another piece of software from what has to be defined again. The last section is a hook, not a promise: the extensions it names were not built or tested for this series, and the post says where the evidence comes from for each claim about them.
 
 ## What the series found

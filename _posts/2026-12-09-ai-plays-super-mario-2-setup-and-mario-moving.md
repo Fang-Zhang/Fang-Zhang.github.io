@@ -6,6 +6,8 @@ tags: [reinforcement-learning, games, super-mario, stable-retro, gymnasium, tuto
 description: "Part 2 of the AI Plays Super Mario series. Install Stable-Retro and Gymnasium, import a ROM you own, and write two short Python scripts that make Mario move. Includes the three errors most likely to appear and what they mean."
 ---
 
+*Part 2 of [AI Plays Super Mario: series overview](/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/#what-the-series-builds).*
+
 [Part 1](/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/) defined what the AI sees, does and wants. This post builds the ground it stands on: a Python environment where the game runs, accepts button presses and returns pictures. It ends with two short scripts, one that presses random buttons and one that holds RIGHT and records a video. No learning happens yet. If the checkpoints below match, everything later in the series will run.
 
 ## What was tested

@@ -6,6 +6,8 @@ tags: [llm, vision-language-models, games, benchmarks, super-mario, series]
 description: "Part 8 of the AI Plays Super Mario series. How a language model plays a video game through a harness, what four research papers measured, how to read their numbers, and where the approach sits next to the PPO agent built in Parts 5 to 7."
 ---
 
+*Part 8 of [AI Plays Super Mario: series overview](/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/#what-the-series-builds).*
+
 This post covers a different kind of player: a general-purpose language model that was never trained on Mario and is asked to play it through a screenshot and a prompt. It describes the loop around the model (the harness), summarises four papers that measured such players (VideoGameBench, lmgame-Bench, RL4VLM and BALROG), and gives a short list of questions for reading any benchmark of this kind. Unlike Parts 3 to 7 there is no new training here: no language model was run on Mario for this post, so every number about language-model players is quoted from the papers, with the version that was read, and every number about our own agent is from the earlier posts. Where the post does arithmetic of its own, it says so.
 
 ## The loop, and what a harness is

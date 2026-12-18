@@ -6,6 +6,8 @@ tags: [reinforcement-learning, games, super-mario, stable-retro, gymnasium, tuto
 description: "Part 3 of the AI Plays Super Mario series. Read Mario's position from the game's memory, then wrap the emulator in a Gymnasium environment with 7 actions, frame skipping, 84x84 grayscale input and a reward. Includes the code and the outputs it produced."
 ---
 
+*Part 3 of [AI Plays Super Mario: series overview](/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/#what-the-series-builds).*
+
 [Part 2](/posts/ai-plays-super-mario-2-setup-and-mario-moving/) ended with Mario running into the first Goomba. This post turns the raw emulator into the environment a training algorithm can use. It reads Mario's position from the game's memory, shrinks the picture, reduces the buttons to seven choices, holds each choice for four frames, and computes a reward. The result is one file, `mario_env.py`, which every later post imports. The checkpoint at the end shows what two fixed strategies score in it.
 
 All outputs below come from the same machine as Part 2 (Ubuntu 24.04 under WSL2, Python 3.14.7, no GPU).

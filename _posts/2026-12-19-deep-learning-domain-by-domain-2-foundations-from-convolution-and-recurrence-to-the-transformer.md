@@ -8,6 +8,8 @@ description: "Part 2 of Deep Learning, Domain by Domain. The three network desig
 
 This post does one thing: it explains the three network designs that the rest of the series relies on, in the order they appeared. For each it states the problem it was built for, what it changed, and the figures its own paper reports. [Part 1](/posts/deep-learning-domain-by-domain-1-a-short-history/) gave the dates; this part gives the mechanisms. It ends with a short program that computes the one formula at the centre of the Transformer.
 
+For an application of a convolutional policy to a game, see [AI Plays Super Mario: Training the Level 1 Agent](/posts/ai-plays-super-mario-7-training-the-level-1-agent/).
+
 ## The problem: two shapes of data
 
 Most of the data in the later parts has one of two shapes. An image is a grid, where nearby cells are related and the same pattern can appear anywhere. Text, speech and a game's moves are sequences, where order matters and what comes later may depend on something that came much earlier. The three designs below are three answers to how a layer should connect its inputs given those shapes.

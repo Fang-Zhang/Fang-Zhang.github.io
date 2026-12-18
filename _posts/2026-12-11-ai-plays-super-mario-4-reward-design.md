@@ -6,6 +6,8 @@ tags: [reinforcement-learning, games, super-mario, reward-design, ppo, tutorial,
 description: "Part 4 of the AI Plays Super Mario series. The same level, the same algorithm and the same budget, trained three times with three different rewards. Progress reward clears the level, game score clears it less often, and clear-only reward learns nothing."
 ---
 
+*Part 4 of [AI Plays Super Mario: series overview](/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/#what-the-series-builds).*
+
 [Part 3](/posts/ai-plays-super-mario-3-the-environment/) built the environment, including a reward that pays for moving right. This post changes only that reward and trains the same AI three times: once paid for progress, once paid for the game's own score, and once paid only for clearing the level. It reports what each version learned, with videos, and says which of the results can be trusted and which cannot. The training algorithm is PPO, which Part 5 explains. Here it is a fixed tool.
 
 ## The setup

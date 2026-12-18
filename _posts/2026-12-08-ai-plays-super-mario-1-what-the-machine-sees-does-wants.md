@@ -65,15 +65,15 @@ The difficulty is that reward arrives late. A jump pressed now pays off a second
 ## What the series builds
 
 1. What the machine sees, does and wants (this post)
-2. Setup: Mario moving on screen from a few lines of Python
-3. The environment: emulator, memory and the data the game exposes
-4. Reward design: the same level with different rewards
-5. Algorithms: DQN and PPO compared
-6. Learning from a demonstrator: cloning and DAgger
-7. Training the level 1 agent
-8. Language-model players: how they work and how they are evaluated
-9. What game companies use AI players for
-10. Review, and what carries over to other games and software
+2. [Setup: Mario moving on screen from a few lines of Python](/posts/ai-plays-super-mario-2-setup-and-mario-moving/)
+3. [The environment: emulator, memory and the data the game exposes](/posts/ai-plays-super-mario-3-the-environment/)
+4. [Reward design: the same level with different rewards](/posts/ai-plays-super-mario-4-reward-design/)
+5. [Algorithms: DQN and PPO compared](/posts/ai-plays-super-mario-5-dqn-and-ppo/)
+6. [Learning from a demonstrator: cloning and DAgger](/posts/ai-plays-super-mario-6-learning-from-a-demonstrator/)
+7. [Training the level 1 agent](/posts/ai-plays-super-mario-7-training-the-level-1-agent/)
+8. [Language-model players: how they work and how they are evaluated](/posts/ai-plays-super-mario-8-language-model-players/)
+9. [What game companies use AI players for](/posts/ai-plays-super-mario-9-what-game-companies-use-ai-players-for/)
+10. [Review, and what carries over to other games and software](/posts/ai-plays-super-mario-10-review-and-what-carries-over/)
 
 Every post carries runnable code that builds on the previous one, and ends with a checkpoint: the output to expect, and what to check if the numbers differ. Hardware and time figures in the series come from real runs on a 32-core CPU with no GPU. Training the level 1 agent took about 1.5 hours there.
 

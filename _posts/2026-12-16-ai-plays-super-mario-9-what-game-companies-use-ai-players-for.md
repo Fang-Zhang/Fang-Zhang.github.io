@@ -6,6 +6,8 @@ tags: [game-ai, playtesting, npc, reinforcement-learning, behavioral-cloning, su
 description: "Part 9 of the AI Plays Super Mario series. Four documented uses of AI players in the games industry and research (level-difficulty testing, coverage testing, a shipped reinforcement-learning goalkeeper, a language-model teammate) and one research agent, each read from the primary source and mapped back to the techniques of Parts 4 to 8."
 ---
 
+*Part 9 of [AI Plays Super Mario: series overview](/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/#what-the-series-builds).*
+
 This post looks at what AI players are used for outside a tutorial series. It reads the primary sources for five systems (a conference paper, a research group's summary, a company announcement, a developer Q&A and a research lab's report) and for each says what the AI does, what was measured, who reported it, and which technique from Parts 4 to 8 it corresponds to. Every number below is the source's own, reported by the company or lab that built the system; none was reproduced here, and no Mario run was made for this post. Where a source gives a claim without a measurement, the post says so.
 
 ## 1. Testing levels: an imitation agent that predicts difficulty

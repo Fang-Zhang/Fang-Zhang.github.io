@@ -6,6 +6,8 @@ tags: [imitation-learning, behavioural-cloning, dagger, games, super-mario, tuto
 description: "Part 6 of the AI Plays Super Mario series. A scripted demonstrator clears level 1, a network copies its key presses from screenshots, and the copy fails. The failure, the DAgger fix from the literature, and what the DAgger rounds did here: still 0 clears out of 20."
 ---
 
+*Part 6 of [AI Plays Super Mario: series overview](/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/#what-the-series-builds).*
+
 [Part 5](/posts/ai-plays-super-mario-5-dqn-and-ppo/) ended by asking whether an AI can learn by copying a player instead of by trial and error. This post tries it. A scripted demonstrator, a program and not a human, plays level 1 while every screen and key press is recorded; a neural network is trained to predict the key from the screen; and the copy is let loose on the level. The copy never clears it. The post shows the code, the numbers, the cause that the literature gives for this kind of failure, the fix from the literature (DAgger) and what two rounds of that fix did here: no clears either. All numbers are single runs with one random seed per setting, and the reason for the failure here was not established.
 
 ## Imitation instead of reward

@@ -6,6 +6,8 @@ tags: [reinforcement-learning, dqn, ppo, games, super-mario, tutorial, series]
 description: "Part 5 of the AI Plays Super Mario series. DQN learns how good each button is; PPO learns which button to press. Two runnable toy examples show the update rule of each, and the PPO settings used in this series are explained one by one."
 ---
 
+*Part 5 of [AI Plays Super Mario: series overview](/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/#what-the-series-builds).*
+
 [Part 4](/posts/ai-plays-super-mario-4-reward-design/) showed that the reward decides what the AI learns, and treated the training algorithm as a fixed tool. This post opens the tool. It explains the two algorithms most game-playing AIs are built on, DQN and PPO, with one tiny runnable example for each, and then lists the PPO settings used in the Mario runs and what each one does. No new Mario training was run for this post, so there is no DQN-versus-PPO result on Mario here, and none is claimed.
 
 ## Two questions an algorithm can answer

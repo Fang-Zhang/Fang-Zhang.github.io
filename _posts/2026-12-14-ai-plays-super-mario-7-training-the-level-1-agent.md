@@ -6,7 +6,11 @@ tags: [reinforcement-learning, ppo, games, super-mario, tutorial, series]
 description: "Part 7 of the AI Plays Super Mario series. The full PPO training script, how to evaluate it, and what five seeds of the same setup produced: the level gets cleared in all of them, but how often depends on the seed, the checkpoint and the way the agent picks its button."
 ---
 
+*Part 7 of [AI Plays Super Mario: series overview](/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/#what-the-series-builds).*
+
 This post trains the agent. It gives the complete PPO training script, the evaluation script, and the results of running the same setup with five different random seeds, because one run turned out not to be enough to say what a reader will get. The answer is that every run learns to clear level 1 most of the time when it samples its buttons, and that the stricter test, always pressing the single most likely button, passes for some seeds and fails completely for others. The post also traces one such failure to its cause, on a staircase near the end of the level.
+
+For background on the convolutional network design used by the policy, see [Deep Learning, Domain by Domain: Foundations](/posts/deep-learning-domain-by-domain-2-foundations-from-convolution-and-recurrence-to-the-transformer/).
 
 ## What the training does
 
