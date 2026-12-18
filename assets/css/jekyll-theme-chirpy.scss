@@ -456,3 +456,41 @@ a:hover {
   color: var(--text-muted-color);
   margin: 0;
 }
+
+/* Keep mobile gutters wide enough for the theme's edge-to-edge code blocks. */
+@media (max-width: 767.98px) {
+  .container-single {
+    min-width: 0;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  #home-columns #col-articles,
+  #home-columns #col-notes {
+    min-width: 0;
+    width: 100%;
+  }
+
+  #hero {
+    align-items: flex-start;
+  }
+
+  #hero .preview-img,
+  #hero-avatar {
+    width: 96px !important;
+    height: 96px !important;
+  }
+
+  #hero-intro {
+    font-size: clamp(1.35rem, 6vw, 1.9rem);
+    white-space: normal;
+  }
+
+  /* Long display equations scroll independently, like code and tables. */
+  .content mjx-container[display='true'] {
+    max-width: 100%;
+    padding: 0.6em 2px;
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+}
