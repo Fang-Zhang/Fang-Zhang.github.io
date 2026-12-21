@@ -1,6 +1,6 @@
 ---
 title: "Deep Learning, Domain by Domain, Part 5: Reinforcement Learning, Robots and Driving"
-date: 2026-12-22 06:00:00 +1300
+date: 2026-12-22 05:55:00 +1300
 categories: [Tech, AI/ML]
 tags: [deep-learning, reinforcement-learning, robotics, self-driving, series]
 description: "Part 5 of Deep Learning, Domain by Domain. Two reinforcement learning methods, five robot-learning papers and two driving papers, with what each reports and what each says it costs."
