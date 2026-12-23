@@ -1,6 +1,6 @@
 ---
 title: "ML Engineer Interviews, With Reference Answers (3/18): Fundamentals and Classical Algorithms"
-date: 2026-12-25 05:55:01 +1300
+date: 2026-12-25 05:55:00 +1300
 categories: [Tech, AI/ML]
 tags: [interview, machine-learning, scikit-learn, series]
 description: "Part 3 of 18. Ten classical-ML interview questions (bias-variance, regularisation, trees, forests, SVM, k-means, feature selection) with reference answers and code that was run, with its output shown."

@@ -20,12 +20,12 @@
 
 - title: "Small Language Models on Small Devices (1/6): The Memory and Bandwidth Arithmetic"
   url: "/posts/slm-edge-1-memory-bandwidth-arithmetic/"
-  date: 2027-01-07 05:55:01 +1300
+  date: 2027-01-02 05:55:02 +1300
   note: "First of 6 posts: how model size, bits per weight and memory bandwidth decide what runs on phones, edge boards and microcontrollers, with measurements."
 
 - title: "Maths for LLMs (1/10): Numbers, Embeddings, Floats and Normalisation"
   url: "/posts/maths-for-llms-1-numbers-embeddings-floats-normalisation/"
-  date: 2027-01-02 05:55:01 +1300
+  date: 2026-12-30 05:55:01 +1300
   note: "First of 10 posts: the maths behind each LLM component, checked with code and real output."
 
 - title: "Tools, Notes and Ideas for Building a LLM"
