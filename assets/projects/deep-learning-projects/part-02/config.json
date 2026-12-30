@@ -1,0 +1,18 @@
+{
+  "seed": 1729,
+  "source_sha256": "01b38ea4c710a84bc18d0bd41271a5a1a92b94e97b2812f4dece97d4a694725e",
+  "train_chapters": [1,2,3,4,5,6,7,8,9],
+  "validation_chapters": [10],
+  "test_chapters": [11,12],
+  "vocabulary_max": 800,
+  "min_count": 5,
+  "window": 2,
+  "max_train_pairs": 80000,
+  "max_eval_pairs": 5000,
+  "embedding_dim": 48,
+  "negative_samples": 5,
+  "epochs": 16,
+  "batch_size": 2048,
+  "learning_rate": 0.015,
+  "probes": ["alice", "rabbit", "queen", "king", "cat", "turtle", "duchess", "hatter"]
+}
