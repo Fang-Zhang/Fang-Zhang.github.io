@@ -1,0 +1,48 @@
+# Fang Zhang
+
+> An independent blog about AI, the mind, and the cosmos. It explores the mathematics, models, and systems behind AI; how people think and learn; and the larger world we are part of. Posts include explanations, code, experiments, philosophy, and reflections.
+
+Site: https://fang-zhang.com/
+Language: English, with some Chinese-language posts.
+
+## Start here
+
+- [About](https://fang-zhang.com/about/): The three directions of the blog and its exploratory approach.
+- [Reading List](https://fang-zhang.com/reading/): Books, papers, and other resources.
+
+## AI: mathematics, models, and systems
+
+- [Learning Rate](https://fang-zhang.com/posts/learning-rate-the-one-number-that-controls-how-ai-learns/): How the size of an update affects neural-network training.
+- [The Evolution of LLM Architecture](https://fang-zhang.com/posts/evolution-of-llm-architecture/): A guide to stages in language-model architecture.
+- [The Learning Path Landscape for LLMs](https://fang-zhang.com/posts/the-learning-path-landscape-for-llms/): A map of language-model learning paths.
+- [DeepInfer: How DeepSeek Serves a Model Cheaply](https://fang-zhang.com/posts/deepinfer-how-deepseek-serves-a-model-cheaply/): A source-based walkthrough of inference serving.
+- [Deep Learning, Domain by Domain: A Short History](https://fang-zhang.com/posts/deep-learning-domain-by-domain-1-a-short-history/): The opening article of a series surveying deep learning.
+- [AI Plays Super Mario: What the Machine Sees, Does and Wants](https://fang-zhang.com/posts/ai-plays-super-mario-1-what-the-machine-sees-does-wants/): The opening article of a game-playing AI series.
+- [ML Engineer Interviews: Tell Me About Yourself](https://fang-zhang.com/posts/ml-engineer-interviews-1-tell-me-about-yourself/): The opening article of an interview-question series with reference answers.
+
+## The mind, thinking, and philosophy
+
+- [How to Think Clearly: Where Thinking Breaks and What to Put There](https://fang-zhang.com/posts/where-thinking-breaks-and-what-to-put-there/): A map of the thinking series and its safeguards.
+- [Thinking in Systems](https://fang-zhang.com/posts/thinking-in-systems/): A walkthrough of systems, feedback, and leverage points.
+- [The Ten Wings: How Confucius Gave the iChing Its Voice](https://fang-zhang.com/posts/the-ten-wings-how-confucius-gave-the-iching-its-voice/): An introduction to the Ten Wings of the iChing.
+- [I Am a Language Model Too](https://fang-zhang.com/posts/i-am-a-language-model-too/): A personal essay comparing model training and stages of human life.
+
+## The cosmos
+
+- [Every Distance Is a Delay](https://fang-zhang.com/posts/every-distance-is-a-delay/): Light travel time, cosmic scale, and perspective.
+- [The Dark Is Light That Has Not Arrived](https://fang-zhang.com/posts/the-dark-is-light-that-has-not-arrived/): Olbers' paradox and the darkness of the night sky.
+
+## Feeds and indexes
+
+- [RSS feed](https://fang-zhang.com/feed.xml)
+- [Sitemap](https://fang-zhang.com/sitemap.xml)
+- [Archives](https://fang-zhang.com/archives/)
+- [Categories](https://fang-zhang.com/categories/)
+- [Tags](https://fang-zhang.com/tags/)
+
+## Guidance for agents
+
+- Prefer canonical article URLs under https://fang-zhang.com/ when citing the blog.
+- Follow each article's source links and distinguish cited claims from the author's interpretations, calculations, and analogies.
+- Respect copyright and attribution for quoted material. Check the publication date and any stated limitations before relying on an article.
+- The links above point to published pages; use the indexes and feed to discover additional published work.

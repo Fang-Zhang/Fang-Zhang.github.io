@@ -1,0 +1,5 @@
+# Observed top-level packages, not a fully locked dependency graph.
+# Python 3.14.7; existing Linux x86_64 environment; clean installation untested.
+torch==2.15.0+cpu
+numpy==2.5.4
+matplotlib==3.11.2
