@@ -1,0 +1,2 @@
+LibriSpeech ASR corpus; Vassil Panayotov, assisted by Daniel Povey; clip 6930-75918-0000; source https://openslr.org/12; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/; FLAC converted to WAV; white Gaussian noise added at target -5 dB SNR; no scaling.
+Full licence terms: https://creativecommons.org/licenses/by/4.0/legalcode.en. No endorsement implied. Rights of speakers and other rights require separate review.
