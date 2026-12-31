@@ -1,0 +1,38 @@
+[
+  {
+    "policy": "random",
+    "episodes": 100,
+    "successes": 30,
+    "success_rate": 0.3,
+    "mean_return": -0.02020000000000001,
+    "mean_steps": 16.31,
+    "truncations": 70
+  },
+  {
+    "policy": "dqn-11",
+    "episodes": 100,
+    "successes": 100,
+    "success_rate": 1.0,
+    "mean_return": 0.9540000000000001,
+    "mean_steps": 3.3,
+    "truncations": 0
+  },
+  {
+    "policy": "dqn-22",
+    "episodes": 100,
+    "successes": 89,
+    "success_rate": 0.89,
+    "mean_return": 0.8031999999999999,
+    "mean_steps": 5.23,
+    "truncations": 11
+  },
+  {
+    "policy": "dqn-33",
+    "episodes": 100,
+    "successes": 99,
+    "success_rate": 0.99,
+    "mean_return": 0.9406,
+    "mean_steps": 3.46,
+    "truncations": 1
+  }
+]
