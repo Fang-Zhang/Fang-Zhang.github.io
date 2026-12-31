@@ -1,0 +1,5 @@
+# Source and modification notice
+
+The synthetic scenes include complete resized photographs. Coffee: Rachel Michetti; courtesy of Pikolo Espresso Bar; the scikit-image 0.25.2 wheel says “No copyright restrictions. CC0 by the photographer” without specifying a CC0 version. Clock: Stefan van der Walt; the wheel says “Released into the public domain by the photographer.” The source photographs were square-resized to 27 × 27 and composited on generated colored backgrounds; replay panels enlarge and annotate these synthetic scenes. The clock photo is already motion-blurred. Outputs are saved predictions, not live inference.
+
+The local wheel's image-specific metadata was the source for these rights statements; the original sites were not accessed. Further provenance and input hashes are in SOURCES.md in the project archive. The renderer uses DejaVu Sans; the original font is not distributed with this image/video. Its Bitstream/DejaVu copyright and permission notice is included in the project archive as FONT-LICENSE.txt.
